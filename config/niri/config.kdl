@@ -71,6 +71,10 @@ hotkey-overlay {
 
 prefer-no-csd
 
+environment {
+    QT_QPA_PLATFORMTHEME "qt6ct"
+}
+
 screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
 
 xwayland-satellite {
