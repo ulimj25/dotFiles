@@ -8,7 +8,7 @@ theme = noctalia
 adjust-cursor-thickness = 2
 cursor-style = underline
 
-background-opacity = 0.8
+background-opacity = 0.95
 
 window-padding-x = 10
 window-padding-y = 10
